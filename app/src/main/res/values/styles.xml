@@ -66,4 +66,15 @@
 
     </style>
 
+
+    <style name="RefLine.NavigationIndicator"
+        parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+
+        <item name="android:color">@color/ref_nav_indicator</item>
+        <item name="android:width">64dp</item>
+        <item name="android:height">32dp</item>
+
+    </style>
+
+
 </resources>
