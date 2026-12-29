@@ -11,9 +11,6 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import android.content.Intent
-import android.widget.Button
-
 
 class MainActivity : AppCompatActivity() {
 
@@ -56,6 +53,16 @@ class MainActivity : AppCompatActivity() {
         val temperatureSlider =
             findViewById<SeekBar>(R.id.temperatureSlider)
 
+        // Restore screen state
+        temperature = savedInstanceState
+            ?.getInt("temperature", 20) ?: 20
+
+        val modelIndex = savedInstanceState
+            ?.getInt("selected_model", 0) ?: 0
+
+        selectedModel = DemoModel.entries[modelIndex]
+
+        // Configure model selector
         val adapter = ArrayAdapter.createFromResource(
             this,
             R.array.demo_models,
@@ -67,6 +74,7 @@ class MainActivity : AppCompatActivity() {
         )
 
         modelSpinner.adapter = adapter
+        modelSpinner.setSelection(selectedModel.ordinal)
 
         modelSpinner.onItemSelectedListener =
             object : AdapterView.OnItemSelectedListener {
@@ -85,6 +93,9 @@ class MainActivity : AppCompatActivity() {
                     parent: AdapterView<*>?
                 ) = Unit
             }
+
+        // Configure temperature slider
+        temperatureSlider.progress = temperature + 30
 
         temperatureSlider.setOnSeekBarChangeListener(
             object : SeekBar.OnSeekBarChangeListener {
@@ -108,35 +119,18 @@ class MainActivity : AppCompatActivity() {
             }
         )
 
-        findViewById<Button>(
-            R.id.openReferenceButton
-        ).setOnClickListener {
-
-            val intent = Intent(
-                this,
-                ReferenceActivity::class.java
-            )
-
-            startActivity(intent)
-        }
-
-        findViewById<Button>(
-            R.id.openSettingsButton
-        ).setOnClickListener {
-
-            val intent = Intent(
-                this,
-                SettingsActivity::class.java
-            )
-
-            startActivity(intent)
-        }
-
-
+        // Configure bottom navigation
+        NavigationManager.setup(this, R.id.navSlider)
 
         updateScreen()
     }
 
+    override fun onSaveInstanceState(outState: Bundle) {
+        outState.putInt("temperature", temperature)
+        outState.putInt("selected_model", selectedModel.ordinal)
+
+        super.onSaveInstanceState(outState)
+    }
 
     private fun updateScreen() {
 

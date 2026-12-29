@@ -1,162 +1,154 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView
+<LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/ref_background"
-    android:fillViewport="true">
+    android:orientation="vertical"
+    android:background="@color/ref_background">
 
-    <LinearLayout
+    <ScrollView
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:padding="20dp">
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
 
-        <TextView
-            style="@style/RefLine.Title"
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/app_name" />
+            android:orientation="vertical"
+            android:padding="20dp">
 
-        <TextView
-            style="@style/RefLine.Caption"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
-            android:text="@string/app_subtitle" />
-
-        <com.google.android.material.card.MaterialCardView
-            style="@style/RefLine.Card"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="24dp">
-
-            <LinearLayout
+            <TextView
+                style="@style/RefLine.Title"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="20dp">
+                android:text="@string/app_name" />
 
-                <TextView
-                    style="@style/RefLine.Heading"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="@string/model_title" />
+            <TextView
+                style="@style/RefLine.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/app_subtitle" />
 
-                <Spinner
-                    android:id="@+id/modelSpinner"
-                    android:layout_width="match_parent"
-                    android:layout_height="48dp"
-                    android:layout_marginTop="12dp" />
-
-                <TextView
-                    style="@style/RefLine.Caption"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="24dp"
-                    android:gravity="center"
-                    android:text="@string/temperature" />
-
-                <TextView
-                    android:id="@+id/temperatureText"
-                    style="@style/RefLine.Value"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:gravity="center" />
-
-                <SeekBar
-                    android:id="@+id/temperatureSlider"
-                    android:layout_width="match_parent"
-                    android:layout_height="48dp"
-                    android:layout_marginTop="12dp"
-                    android:max="90"
-                    android:progress="50"
-                    android:progressTint="@color/ref_primary"
-                    android:thumbTint="@color/ref_primary" />
+            <com.google.android.material.card.MaterialCardView
+                style="@style/RefLine.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:orientation="horizontal">
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        style="@style/RefLine.Heading"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/model_title" />
+
+                    <Spinner
+                        android:id="@+id/modelSpinner"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:layout_marginTop="12dp" />
 
                     <TextView
                         style="@style/RefLine.Caption"
-                        android:layout_width="0dp"
+                        android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="@string/temperature_min" />
+                        android:layout_marginTop="24dp"
+                        android:gravity="center"
+                        android:text="@string/temperature" />
 
                     <TextView
-                        style="@style/RefLine.Caption"
-                        android:layout_width="0dp"
+                        android:id="@+id/temperatureText"
+                        style="@style/RefLine.Value"
+                        android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:gravity="end"
-                        android:text="@string/temperature_max" />
+                        android:layout_marginTop="8dp"
+                        android:gravity="center" />
+
+                    <SeekBar
+                        android:id="@+id/temperatureSlider"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:layout_marginTop="12dp"
+                        android:max="90"
+                        android:progress="50"
+                        android:progressTint="@color/ref_primary"
+                        android:thumbTint="@color/ref_primary" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/RefLine.Caption"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/temperature_min" />
+
+                        <TextView
+                            style="@style/RefLine.Caption"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="end"
+                            android:text="@string/temperature_max" />
+
+                    </LinearLayout>
 
                 </LinearLayout>
 
-            </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
 
-        </com.google.android.material.card.MaterialCardView>
-
-        <com.google.android.material.card.MaterialCardView
-            style="@style/RefLine.Card"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="20dp">
-
-            <LinearLayout
+            <com.google.android.material.card.MaterialCardView
+                style="@style/RefLine.Card"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="20dp">
+                android:layout_marginTop="20dp">
 
-                <TextView
-                    style="@style/RefLine.Heading"
+                <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="@string/chart_title" />
+                    android:orientation="vertical"
+                    android:padding="20dp">
 
-                <com.example.refline.DemoChartView
-                    android:id="@+id/demoChart"
-                    android:layout_width="match_parent"
-                    android:layout_height="220dp"
-                    android:layout_marginTop="16dp"
-                    android:contentDescription="@string/chart_description" />
+                    <TextView
+                        style="@style/RefLine.Heading"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/chart_title" />
 
-                <TextView
-                    style="@style/RefLine.Caption"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="16dp"
-                    android:text="@string/chart_warning" />
+                    <com.example.refline.DemoChartView
+                        android:id="@+id/demoChart"
+                        android:layout_width="match_parent"
+                        android:layout_height="220dp"
+                        android:layout_marginTop="16dp"
+                        android:contentDescription="@string/chart_description" />
 
-            </LinearLayout>
+                    <TextView
+                        style="@style/RefLine.Caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:text="@string/chart_warning" />
 
-        </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
 
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/openReferenceButton"
+            </com.google.android.material.card.MaterialCardView>
 
-            style="@style/RefLine.Button"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
-            android:text="@string/open_reference" />
+        </LinearLayout>
 
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/openSettingsButton"
-            style="@style/RefLine.Button"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="@string/open_settings" />
+    </ScrollView>
 
+    <include
+        layout="@layout/view_bottom_navigation" />
 
-
-    </LinearLayout>
-
-</ScrollView>
+</LinearLayout>

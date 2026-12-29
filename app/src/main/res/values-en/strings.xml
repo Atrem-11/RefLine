@@ -57,4 +57,8 @@
 
     <string name="about_description">Mobile refrigeration reference</string>
 
+    <string name="nav_slider">Slider</string>
+    <string name="nav_reference">Reference</string>
+    <string name="nav_settings">Settings</string>
+
 </resources>

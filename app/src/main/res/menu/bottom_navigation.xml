@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navSlider"
+        android:icon="@drawable/ic_slider"
+        android:title="@string/nav_slider" />
+
+    <item
+        android:id="@+id/navReference"
+        android:icon="@drawable/ic_reference"
+        android:title="@string/nav_reference" />
+
+    <item
+        android:id="@+id/navSettings"
+        android:icon="@drawable/ic_settings"
+        android:title="@string/nav_settings" />
+
+</menu>

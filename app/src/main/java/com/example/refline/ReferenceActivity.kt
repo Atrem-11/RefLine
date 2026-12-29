@@ -36,10 +36,7 @@ class ReferenceActivity : AppCompatActivity() {
             insets
         }
 
-        findViewById<Button>(R.id.backButton)
-            .setOnClickListener {
-                finish()
-            }
+        NavigationManager.setup(this, R.id.navReference)
 
         loadReference()
     }

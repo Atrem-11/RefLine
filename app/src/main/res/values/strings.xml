@@ -56,5 +56,9 @@
 
     <string name="about_description">Мобильный справочник по холодильной технике</string>
 
+    <string name="nav_slider">Линейка</string>
+    <string name="nav_reference">Справочник</string>
+    <string name="nav_settings">Настройки</string>
+
 
 </resources>

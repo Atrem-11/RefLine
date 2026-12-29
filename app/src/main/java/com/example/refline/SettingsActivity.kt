@@ -38,11 +38,7 @@ class SettingsActivity : AppCompatActivity() {
             insets
         }
 
-        findViewById<Button>(
-            R.id.settingsBackButton
-        ).setOnClickListener {
-            finish()
-        }
+        NavigationManager.setup(this, R.id.navSettings)
 
         setupLanguage()
         setupTheme()
