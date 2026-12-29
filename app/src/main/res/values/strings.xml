@@ -32,4 +32,29 @@
 
     <string name="reference_error">Не удалось загрузить данные справочника.</string>
 
+    <string name="settings_title">Настройки</string>
+
+    <string name="settings_subtitle">Персонализация приложения</string>
+
+    <string name="open_settings">Открыть настройки</string>
+
+    <string name="language_title">Язык приложения</string>
+
+    <string name="language_russian">Русский</string>
+
+    <string name="language_english">English</string>
+
+    <string name="theme_title">Тема оформления</string>
+
+    <string name="theme_light">Светлая</string>
+
+    <string name="theme_dark">Тёмная</string>
+
+    <string name="about_title">О приложении</string>
+
+    <string name="app_version">Версия 1.0</string>
+
+    <string name="about_description">Мобильный справочник по холодильной технике</string>
+
+
 </resources>

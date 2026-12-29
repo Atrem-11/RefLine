@@ -120,6 +120,19 @@ class MainActivity : AppCompatActivity() {
             startActivity(intent)
         }
 
+        findViewById<Button>(
+            R.id.openSettingsButton
+        ).setOnClickListener {
+
+            val intent = Intent(
+                this,
+                SettingsActivity::class.java
+            )
+
+            startActivity(intent)
+        }
+
+
 
         updateScreen()
     }

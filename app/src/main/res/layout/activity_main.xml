@@ -140,11 +140,21 @@
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/openReferenceButton"
+
             style="@style/RefLine.Button"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="20dp"
             android:text="@string/open_reference" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/openSettingsButton"
+            style="@style/RefLine.Button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/open_settings" />
+
 
 
     </LinearLayout>

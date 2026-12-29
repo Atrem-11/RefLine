@@ -9,9 +9,7 @@ class ReferenceRepository(
 
     fun loadItems(): List<ReferenceItem> {
 
-        val language =
-            context.resources.configuration
-                .locales[0].language
+        val language = SettingsManager(context).getLanguage()
 
         val suffix = if (language == "en") {
             "en"

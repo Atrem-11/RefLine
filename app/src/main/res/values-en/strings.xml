@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">RefLine</string>
+    <string name="app_subtitle">Refrigeration reference</string>
+
+    <string name="model_title">Demonstration model</string>
+
+    <string-array name="demo_models">
+        <item>Model 1</item>
+        <item>Model 2</item>
+        <item>Model 3</item>
+    </string-array>
+
+    <string name="temperature">Temperature</string>
+    <string name="temperature_value">%1$d °C</string>
+    <string name="temperature_min">−30 °C</string>
+    <string name="temperature_max">60 °C</string>
+
+    <string name="chart_title">Chart</string>
+
+    <string name="chart_description">Relationship between temperature and relative pressure</string>
+
+    <string name="chart_warning">Illustrative model. Not intended for engineering calculations.</string>
+
+    <string name="reference_title">Reference</string>
+
+    <string name="reference_subtitle">Basic refrigeration concepts</string>
+
+    <string name="open_reference">Open reference</string>
+
+    <string name="back">Back</string>
+
+    <string name="reference_error">Failed to load reference data.</string>
+
+    <string name="settings_title">Settings</string>
+
+    <string name="settings_subtitle">Application preferences</string>
+
+    <string name="open_settings">Open settings</string>
+
+    <string name="language_title">App language</string>
+
+    <string name="language_russian">Русский</string>
+
+    <string name="language_english">English</string>
+
+    <string name="theme_title">Appearance</string>
+
+    <string name="theme_light">Light</string>
+
+    <string name="theme_dark">Dark</string>
+
+    <string name="about_title">About</string>
+
+    <string name="app_version">Version 1.0</string>
+
+    <string name="about_description">Mobile refrigeration reference</string>
+
+</resources>
