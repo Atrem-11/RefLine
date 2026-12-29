@@ -1,3 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
+
     <string name="app_name">RefLine</string>
+    <string name="app_subtitle">Линейка холодильщика</string>
+
+    <string name="model_title">Демонстрационная модель</string>
+
+    <string-array name="demo_models">
+        <item>Модель 1</item>
+        <item>Модель 2</item>
+        <item>Модель 3</item>
+    </string-array>
+
+    <string name="temperature">Температура</string>
+    <string name="temperature_value">%1$d °C</string>
+    <string name="temperature_min">−30 °C</string>
+    <string name="temperature_max">60 °C</string>
+
+    <string name="chart_title">График</string>
+    <string name="chart_description">Зависимость температуры и условного давления</string>
+
+    <string name="chart_warning">Модель</string>
+
+
 </resources>
