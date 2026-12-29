@@ -22,5 +22,14 @@
 
     <string name="chart_warning">Модель</string>
 
+    <string name="reference_title">Справочник</string>
+
+    <string name="reference_subtitle">Основные понятия холодильной техники</string>
+
+    <string name="open_reference">Открыть справочник</string>
+
+    <string name="back">Назад</string>
+
+    <string name="reference_error">Не удалось загрузить данные справочника.</string>
 
 </resources>

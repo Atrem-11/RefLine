@@ -1,0 +1,44 @@
+[
+  {
+    "id": "refrigerants",
+    "title_ru": "Хладагенты",
+    "title_en": "Refrigerants",
+    "description_ru": "Хладагенты — рабочие вещества холодильных систем, участвующие в переносе тепловой энергии. Они различаются физическими свойствами, химическим составом и областью применения.",
+    "description_en": "Refrigerants are working substances used in refrigeration systems to transfer thermal energy. They differ in physical properties, chemical composition and application."
+  },
+  {
+    "id": "temperature",
+    "title_ru": "Температура",
+    "title_en": "Temperature",
+    "description_ru": "Температура — физическая величина, характеризующая тепловое состояние вещества. Основными единицами измерения являются градусы Цельсия, градусы Фаренгейта и кельвины.",
+    "description_en": "Temperature is a physical quantity describing the thermal state of a substance. Common measurement units include degrees Celsius, degrees Fahrenheit and kelvins."
+  },
+  {
+    "id": "pressure",
+    "title_ru": "Давление",
+    "title_en": "Pressure",
+    "description_ru": "Давление характеризует отношение силы, действующей перпендикулярно поверхности, к площади этой поверхности. В системе СИ измеряется в паскалях.",
+    "description_en": "Pressure is the normal force applied to a surface per unit area. Its SI measurement unit is the pascal."
+  },
+  {
+    "id": "phase_transitions",
+    "title_ru": "Фазовые переходы",
+    "title_en": "Phase transitions",
+    "description_ru": "Фазовый переход представляет собой изменение состояния вещества. Испарение — переход из жидкого состояния в газообразное, конденсация — обратный процесс.",
+    "description_en": "A phase transition is a change in the state of a substance. Evaporation is the transition from liquid to gas, while condensation is the reverse process."
+  },
+  {
+    "id": "refrigeration_cycle",
+    "title_ru": "Холодильный цикл",
+    "title_en": "Refrigeration cycle",
+    "description_ru": "Холодильный цикл представляет собой последовательность термодинамических процессов, обеспечивающих перенос тепловой энергии из охлаждаемой области в окружающую среду.",
+    "description_en": "A refrigeration cycle is a sequence of thermodynamic processes that transfers thermal energy from a cooled area to the surrounding environment."
+  },
+  {
+    "id": "heat_transfer",
+    "title_ru": "Теплообмен",
+    "title_en": "Heat transfer",
+    "description_ru": "Теплообмен — процесс передачи тепловой энергии между телами или областями пространства. Основные механизмы теплообмена: теплопроводность, конвекция и тепловое излучение.",
+    "description_en": "Heat transfer is the movement of thermal energy between bodies or regions of space. The main mechanisms are conduction, convection and thermal radiation."
+  }
+]
