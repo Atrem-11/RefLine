@@ -125,6 +125,15 @@ class MainActivity : AppCompatActivity() {
         updateScreen()
     }
 
+    override fun onResume() {
+        super.onResume()
+
+        NavigationManager.refresh(
+            this,
+            R.id.navSlider
+        )
+    }
+
     override fun onSaveInstanceState(outState: Bundle) {
         outState.putInt("temperature", temperature)
         outState.putInt("selected_model", selectedModel.ordinal)

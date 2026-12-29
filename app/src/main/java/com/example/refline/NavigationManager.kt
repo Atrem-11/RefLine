@@ -16,7 +16,7 @@ object NavigationManager {
                 R.id.bottomNavigation
             )
 
-        navigation.selectedItemId = selectedItem
+        navigation.menu.findItem(selectedItem).isChecked = true
 
         navigation.setOnItemSelectedListener { item ->
 
@@ -53,7 +53,20 @@ object NavigationManager {
                 activity.finish()
             }
 
-            true
+            false
         }
+    }
+
+    fun refresh(
+        activity: AppCompatActivity,
+        selectedItem: Int
+    ) {
+
+        val navigation =
+            activity.findViewById<BottomNavigationView>(
+                R.id.bottomNavigation
+            )
+
+        navigation.menu.findItem(selectedItem).isChecked = true
     }
 }
