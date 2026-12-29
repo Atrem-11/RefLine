@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="ref_primary">#329FEA</color>
+    <color name="ref_primary_dark">#1064A5</color>
+    <color name="ref_accent">#64B5F6</color>
+    <color name="ref_on_primary">#101D2D</color>
+
+    <color name="ref_background">#101D2D</color>
+    <color name="ref_surface">#1D3047</color>
+    <color name="ref_text_primary">#EAF2FA</color>
+    <color name="ref_text_secondary">#A5B8CC</color>
+    <color name="ref_border">#30465F</color>
+
+</resources>

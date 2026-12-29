@@ -1,5 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+
+    <color name="ref_primary">#1682D4</color>
+    <color name="ref_primary_dark">#1064A5</color>
+    <color name="ref_accent">#329FEA</color>
+    <color name="ref_on_primary">#FFFFFF</color>
+
+    <color name="ref_background">#F1F6FB</color>
+    <color name="ref_surface">#FFFFFF</color>
+    <color name="ref_text_primary">#233143</color>
+    <color name="ref_text_secondary">#64748B</color>
+    <color name="ref_border">#D5E2EF</color>
+
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
 </resources>

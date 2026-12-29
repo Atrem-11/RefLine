@@ -1,3 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
+
     <string name="app_name">RefLine</string>
+    <string name="app_subtitle">Линейка холодильщика</string>
+
+    <string name="model_title">Демонстрационная модель</string>
+
+    <string-array name="demo_models">
+        <item>Модель 1</item>
+        <item>Модель 2</item>
+        <item>Модель 3</item>
+    </string-array>
+
+    <string name="temperature">Температура</string>
+    <string name="temperature_value">%1$d °C</string>
+    <string name="temperature_min">−30 °C</string>
+    <string name="temperature_max">60 °C</string>
+
+    <string name="chart_title">График</string>
+    <string name="chart_description">Зависимость температуры и условного давления</string>
+
+    <string name="chart_warning">Модель</string>
+
+    <string name="reference_title">Справочник</string>
+
+    <string name="reference_subtitle">Основные понятия холодильной техники</string>
+
+    <string name="open_reference">Открыть справочник</string>
+
+    <string name="back">Назад</string>
+
+    <string name="reference_error">Не удалось загрузить данные справочника.</string>
+
+    <string name="settings_title">Настройки</string>
+
+    <string name="settings_subtitle">Персонализация приложения</string>
+
+    <string name="open_settings">Открыть настройки</string>
+
+    <string name="language_title">Язык приложения</string>
+
+    <string name="language_russian">Русский</string>
+
+    <string name="language_english">English</string>
+
+    <string name="theme_title">Тема оформления</string>
+
+    <string name="theme_light">Светлая</string>
+
+    <string name="theme_dark">Тёмная</string>
+
+    <string name="about_title">О приложении</string>
+
+    <string name="app_version">Версия 1.0</string>
+
+    <string name="about_description">Мобильный справочник по холодильной технике</string>
+
+    <string name="nav_slider">Линейка</string>
+    <string name="nav_reference">Справочник</string>
+    <string name="nav_settings">Настройки</string>
+
+
 </resources>
