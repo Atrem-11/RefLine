@@ -2,15 +2,25 @@ package com.example.refline
 
 import android.os.Bundle
 import android.util.Log
-import android.widget.Button
+import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.content.ContextCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 
 class ReferenceActivity : AppCompatActivity() {
+
+    private val referenceIcons = listOf(
+        R.drawable.ic_refrigerant,
+        R.drawable.ic_temperature,
+        R.drawable.ic_pressure,
+        R.drawable.ic_phase,
+        R.drawable.ic_cycle,
+        R.drawable.ic_heat_transfer
+    )
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -36,7 +46,10 @@ class ReferenceActivity : AppCompatActivity() {
             insets
         }
 
-        NavigationManager.setup(this, R.id.navReference)
+        NavigationManager.setup(
+            this,
+            R.id.navReference
+        )
 
         loadReference()
     }
@@ -49,11 +62,13 @@ class ReferenceActivity : AppCompatActivity() {
 
         val repository = ReferenceRepository(this)
 
+        container.removeAllViews()
+
         try {
 
             val items = repository.loadItems()
 
-            items.forEach { item ->
+            items.forEachIndexed { index, item ->
 
                 val card = layoutInflater.inflate(
                     R.layout.item_reference,
@@ -61,13 +76,26 @@ class ReferenceActivity : AppCompatActivity() {
                     false
                 )
 
-                card.findViewById<TextView>(
-                    R.id.itemTitle
-                ).text = item.title
+                val icon = card.findViewById<ImageView>(
+                    R.id.itemIcon
+                )
 
-                card.findViewById<TextView>(
+                val title = card.findViewById<TextView>(
+                    R.id.itemTitle
+                )
+
+                val description = card.findViewById<TextView>(
                     R.id.itemDescription
-                ).text = item.description
+                )
+
+                icon.setImageResource(
+                    referenceIcons.getOrElse(index) {
+                        R.drawable.ic_reference
+                    }
+                )
+
+                title.text = item.title
+                description.text = item.description
 
                 container.addView(card)
             }
@@ -80,9 +108,22 @@ class ReferenceActivity : AppCompatActivity() {
                 exception
             )
 
+            container.removeAllViews()
+
             val errorText = TextView(this).apply {
-                text = getString(R.string.reference_error)
+
+                text = getString(
+                    R.string.reference_error
+                )
+
                 textSize = 16f
+
+                setTextColor(
+                    ContextCompat.getColor(
+                        this@ReferenceActivity,
+                        R.color.ref_text_primary
+                    )
+                )
             }
 
             container.addView(errorText)
