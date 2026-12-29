@@ -1,17 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <color name="ref_primary">#1682D4</color>
-    <color name="ref_primary_dark">#1064A5</color>
-    <color name="ref_accent">#329FEA</color>
+    <!-- Brand colors -->
+    <color name="ref_primary">#087BC1</color>
+    <color name="ref_primary_dark">#075A91</color>
+    <color name="ref_accent">#0288D1</color>
     <color name="ref_on_primary">#FFFFFF</color>
 
-    <color name="ref_background">#F1F6FB</color>
+    <!-- Background and surfaces -->
+    <color name="ref_background">#F0F5FA</color>
     <color name="ref_surface">#FFFFFF</color>
-    <color name="ref_text_primary">#233143</color>
-    <color name="ref_text_secondary">#64748B</color>
-    <color name="ref_border">#D5E2EF</color>
+    <color name="ref_surface_variant">#E6EFF7</color>
 
+    <!-- Typography -->
+    <color name="ref_text_primary">#172B40</color>
+    <color name="ref_text_secondary">#54697E</color>
+
+    <!-- Borders -->
+    <color name="ref_border">#D5E2ED</color>
+
+    <!-- Navigation -->
+    <color name="ref_nav_background">#FFFFFF</color>
+    <color name="ref_nav_indicator">#D9EDFC</color>
+    <color name="ref_nav_active">#075A91</color>
+    <color name="ref_nav_inactive">#54697E</color>
+
+    <!-- Temperature slider -->
+    <color name="ref_slider_track">#D5E2ED</color>
+    <color name="ref_slider_thumb">#087BC1</color>
+
+    <!-- Chart -->
+    <color name="ref_chart_line">#087BC1</color>
+    <color name="ref_chart_grid">#D5E2ED</color>
+    <color name="ref_chart_axis">#54697E</color>
+    <color name="ref_chart_fill">#18087BC1</color>
+
+    <!-- Standard colors -->
     <color name="black">#000000</color>
     <color name="white">#FFFFFF</color>
 
