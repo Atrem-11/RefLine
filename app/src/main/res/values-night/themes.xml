@@ -1,7 +1,26 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.RefLine" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.RefLine"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/ref_primary</item>
+        <item name="colorOnPrimary">@color/ref_on_primary</item>
+        <item name="colorSecondary">@color/ref_accent</item>
+
+        <item name="android:colorBackground">
+            @color/ref_background
+        </item>
+
+        <item name="colorSurface">@color/ref_surface</item>
+        <item name="colorOnSurface">@color/ref_text_primary</item>
+
+        <item name="android:windowBackground">
+            @color/ref_background
+        </item>
+
+        <item name="android:fontFamily">sans</item>
+
     </style>
+
 </resources>
